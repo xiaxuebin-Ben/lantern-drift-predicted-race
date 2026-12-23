@@ -19,6 +19,8 @@ import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 from client import MockClient, PredictedClient, USER_AGENT
 from strategy import (
     TRANCHE_FRACTIONS,
